@@ -2,5 +2,9 @@
   "app_logo.json": {
     "op": "add",
     "timestamp": 1796894153847
+  },
+  "version.txt": {
+    "op": "add",
+    "timestamp": 1796894155174
   }
 }
