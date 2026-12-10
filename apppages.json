@@ -6,5 +6,9 @@
   "version.txt": {
     "op": "add",
     "timestamp": 1796894155174
+  },
+  "home.html": {
+    "op": "add",
+    "timestamp": 1796894232730
   }
 }
